@@ -5,7 +5,7 @@
 MatterTrace is a final project prototype for a personal-injury law office. Records arrive from different sources, and staff need to know where each timeline entry came from and who checked it. MatterTrace suggests entries from sample text, flags possible conflicts, and lets staff review the timeline before the assigned attorney approves it.
  
 - [GitHub repository](https://github.com/YourAznGurl/cen4010-final-project)
-- [MatterTrace PDF (Solution Design Report)](https://github.com/YourAznGurl/cen4010-final-project/blob/main/MatterTrace.pdf)
+- [MatterTrace PDF (Solution Design Report)](https://github.com/YourAznGurl/cen4010-final-project/blob/main/MatterTrace_Solution_Design_Report.pdf)
  
 ## Contents
  

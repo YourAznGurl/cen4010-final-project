@@ -89,8 +89,8 @@ All **33 tests** passed locally after the approval fix. The suite mainly checks 
 | --- | --- |
 | `app/` | Flask app: routes, in-memory store, extraction rules, HTML templates, demo data |
 | `tests/` | pytest suite |
-| `docs/` | Architecture diagram |
-| `MatterTrace.pdf` | Solution Design Report |
+| `architecture.png` | Architecture diagram |
+| `MatterTrace_Solution_Design_Report.pdf` | Solution Design Report |
 | `MatterTrace.gif` | Animated demo |
 | `LICENSE`, `CONTRIBUTING.md` | License and contribution notes |
  

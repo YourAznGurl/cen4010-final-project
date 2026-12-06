@@ -26,7 +26,7 @@ MatterTrace is a final project prototype for a personal-injury law office. Recor
  
 ## Architecture
  
-![MatterTrace architecture following the course's Document Intelligence pipeline](./docs/architecture.png)
+![MatterTrace architecture following the course's Document Intelligence pipeline](architecture.png)
  
 MatterTrace follows the course's **Document Intelligence** architecture in one Flask app. The table in [How it works](#how-it-works) maps each element of the pipeline to the code.
  
